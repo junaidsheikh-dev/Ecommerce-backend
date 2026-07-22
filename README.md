@@ -194,9 +194,9 @@ npm start
 
 Backend Developer
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/junaidsheikh-dev
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/junaidsheikh-dev/
 
 ---
 
